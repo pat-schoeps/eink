@@ -1,0 +1,14 @@
+[Unit]
+Description=E-Reader Configuration Service
+After=multi-user.target
+
+[Service]
+Type=simple
+ExecStart=/usr/bin/python3 /home/pi/ereader/src/serial_listener.py
+WorkingDirectory=/home/pi/ereader
+User=root
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

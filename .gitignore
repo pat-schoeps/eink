@@ -1,0 +1,50 @@
+# Credentials and tokens - DO NOT COMMIT
+credentials.json
+token.json
+*.json.backup
+
+# Config app credentials
+config-app/credentials.json
+config-app/token.json
+
+# Pi credentials (if copied locally)
+pi/credentials.json
+pi/token.json
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+*.egg-info/
+
+# Logs
+logs/
+*.log
+
+# OS files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Build
+build/
+dist/
+
+# Test outputs
+/tmp/
+*.png
+!docs/*.png
